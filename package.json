@@ -1,0 +1,21 @@
+{
+  "name": "duty-bot",
+  "version": "1.0.0",
+  "description": "Discord Duty Tracking Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "duty",
+    "fivem"
+  ],
+  "author": "TvojeIme",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "sqlite3": "^5.1.7"
+  }
+}
